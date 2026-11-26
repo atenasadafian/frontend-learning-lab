@@ -139,7 +139,7 @@ display: flex;
 
 ---
 
-## 3. فعال‌سازی Flexbox با display
+## فعال‌سازی Flexbox با display
 
 برای فعال کردن Flexbox از ویژگی `display` استفاده می‌کنیم.
 

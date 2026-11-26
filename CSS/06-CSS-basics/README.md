@@ -291,7 +291,7 @@ Cross Axis
 
 در جهت نوشتار معمول LTR، ترتیب از چپ به راست است.
 
-### 5.2. row-reverse
+### row-reverse
 
 ```css
 .container {
@@ -308,7 +308,7 @@ Cross Axis
 
 در جهت LTR، عناصر از سمت راست چیده می‌شوند.
 
-### 5.3. column
+### column
 
 ```css
 .container {
@@ -329,7 +329,7 @@ Cross Axis
 [ 4 ]
 ```
 
-### 5.4. column-reverse
+### column-reverse
 
 ```css
 .container {

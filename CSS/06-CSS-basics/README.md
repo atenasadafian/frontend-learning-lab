@@ -261,7 +261,7 @@ Cross Axis
 
 ---
 
-## 5. جهت چیدمان با flex-direction
+## جهت چیدمان با flex-direction
 
 ویژگی `flex-direction` جهت قرارگیری عناصر را مشخص می‌کند.
 
@@ -272,7 +272,7 @@ Cross Axis
 - `column`
 - `column-reverse`
 
-### 5.1. row
+### row
 
 مقدار پیش‌فرض است.
 

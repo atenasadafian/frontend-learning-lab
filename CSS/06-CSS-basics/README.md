@@ -61,14 +61,14 @@ CSS:
 
 ---
 
-## 2. مفاهیم اصلی Flexbox
+## مفاهیم اصلی Flexbox
 
 Flexbox از دو بخش اصلی تشکیل شده است:
 
 1. Flex Container
 2. Flex Items
 
-### 2.1. Flex Container
+### Flex Container
 
 عنصری است که ویژگی زیر روی آن تعریف می‌شود:
 
@@ -78,7 +78,7 @@ display: flex;
 
 این عنصر والد یا Container نامیده می‌شود.
 
-### 2.2. Flex Items
+### Flex Items
 
 عناصر فرزند مستقیم Flex Container هستند.
 
@@ -123,7 +123,7 @@ display: flex;
 - `span` مستقیماً Flex Item نیست.
 - برای تبدیل فرزندان داخلی به Flex Item باید روی والد مستقیم آن‌ها نیز `display: flex` تعریف شود.
 
-### 2.3. ویژگی‌های Flex Container و Flex Item
+### ویژگی‌های Flex Container و Flex Item
 
 ویژگی‌های Flexbox به دو گروه تقسیم می‌شوند.
 

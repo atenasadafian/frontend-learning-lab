@@ -450,7 +450,7 @@ Breakpoint به اندازه‌ای از صفحه‌نمایش گفته می‌�
 - تبلت: دو ستون
 - موبایل: یک ستون
 
-## 10. Mobile First و Desktop First
+## Mobile First و Desktop First
 
 دو روش رایج برای نوشتن Media Queries وجود دارد.
 

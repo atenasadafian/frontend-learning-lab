@@ -535,3 +535,732 @@ Breakpoint به اندازه‌ای از صفحه‌نمایش گفته می‌�
 | کاربرد | پروژه‌های جدید | پروژه‌های دسکتاپ‌محور |
 
 **پیشنهاد:** برای بسیاری از پروژه‌های جدید، روش Mobile First انتخاب مناسبی است.
+
+## 11. مثال عملی طراحی واکنش‌گرا
+
+در این بخش یک صفحه ساده شامل Header، Navigation، Main Content، Sidebar و Footer ایجاد می‌کنیم.
+
+### ساختار HTML
+
+```html
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Responsive Website</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>وب‌سایت من</h1>
+    </header>
+
+    <nav class="navbar">
+        <a href="#">خانه</a>
+        <a href="#">درباره ما</a>
+        <a href="#">خدمات</a>
+        <a href="#">تماس با ما</a>
+    </nav>
+
+    <div class="container">
+
+        <main class="main-content">
+            <h2>محتوای اصلی</h2>
+            <p>
+                این بخش شامل محتوای اصلی وب‌سایت است.
+            </p>
+        </main>
+
+        <aside class="sidebar">
+            <h3>نوار کناری</h3>
+            <p>اطلاعات جانبی در این بخش قرار می‌گیرد.</p>
+        </aside>
+
+    </div>
+
+    <footer class="footer">
+        <p>تمامی حقوق محفوظ است.</p>
+    </footer>
+
+</body>
+</html>
+```
+
+### کد CSS
+
+```css
+/* General Styles */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Tahoma, sans-serif;
+    line-height: 1.8;
+}
+
+.header {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    background-color: #1e293b;
+    padding: 15px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.main-content {
+    flex: 3;
+    background-color: #f1f5f9;
+    padding: 20px;
+}
+
+.sidebar {
+    flex: 1;
+    background-color: #e2e8f0;
+    padding: 20px;
+}
+
+.footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    .navbar {
+        gap: 15px;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .header {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 10px;
+    }
+
+    .main-content,
+    .sidebar {
+        padding: 15px;
+    }
+
+}
+```
+
+### بررسی نتیجه
+
+در دسکتاپ:
+
+- منو به‌صورت افقی نمایش داده می‌شود.
+- محتوای اصلی و Sidebar کنار هم هستند.
+- فاصله‌ها بیشتر هستند.
+
+در تبلت:
+
+- محتوای اصلی و Sidebar زیر یکدیگر قرار می‌گیرند.
+- منو همچنان افقی است.
+
+در موبایل:
+
+- منو به حالت عمودی تبدیل می‌شود.
+- محتوای اصلی و Sidebar به‌صورت ستونی نمایش داده می‌شوند.
+- فاصله‌ها کاهش پیدا می‌کنند.
+
+## 12. استفاده از چند Media Query
+
+می‌توانیم در یک فایل CSS چندین Media Query تعریف کنیم.
+
+مثال:
+
+```css
+.title {
+    font-size: 40px;
+    color: black;
+}
+
+@media (max-width: 1200px) {
+    .title {
+        font-size: 35px;
+    }
+}
+
+@media (max-width: 992px) {
+    .title {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 576px) {
+    .title {
+        font-size: 20px;
+    }
+}
+```
+
+در این مثال با کوچک‌تر شدن عرض صفحه، اندازه عنوان نیز کاهش پیدا می‌کند.
+
+**نکته:** هنگام فعال بودن چند شرط، ترتیب قوانین CSS، ویژگی‌های اختصاصی‌بودن Selector و ترتیب قرارگیری قوانین در تعیین استایل نهایی اهمیت دارند.
+
+## 13. Media Query برای حالت افقی و عمودی
+
+گاهی لازم است طراحی صفحه با توجه به جهت قرارگیری دستگاه تغییر کند.
+
+### حالت عمودی
+
+```css
+@media (orientation: portrait) {
+    .container {
+        flex-direction: column;
+    }
+}
+```
+
+### حالت افقی
+
+```css
+@media (orientation: landscape) {
+    .container {
+        flex-direction: row;
+    }
+}
+```
+
+کاربردها:
+
+- تنظیم نمایش تصاویر.
+- تغییر چیدمان کارت‌ها.
+- تنظیم ارتفاع Header.
+- بهینه‌سازی فضای نمایش در موبایل و تبلت.
+
+## 14. Media Query برای قابلیت Hover
+
+در دستگاه‌های دارای ماوس می‌توانیم افکت Hover را فعال کنیم.
+
+```css
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+}
+
+@media (hover: hover) {
+    button:hover {
+        background-color: #1d4ed8;
+        cursor: pointer;
+    }
+}
+```
+
+این کار کمک می‌کند افکت‌های وابسته به Hover فقط در دستگاه‌هایی استفاده شوند که واقعاً از آن پشتیبانی می‌کنند.
+
+**نکته:** برای دستگاه‌های لمسی، عملکرد اصلی دکمه نباید به Hover وابسته باشد.
+
+## 15. Media Query برای تنظیم فونت و تصاویر
+
+### تنظیم فونت
+
+```css
+h1 {
+    font-size: 40px;
+}
+
+p {
+    font-size: 18px;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+}
+```
+
+### تنظیم تصاویر
+
+```css
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+```
+
+با این کد تصویر از عرض والد خود بزرگ‌تر نمی‌شود و نسبت ابعاد آن حفظ می‌شود.
+
+### تغییر اندازه تصویر در موبایل
+
+```css
+.banner {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+@media (max-width: 576px) {
+    .banner {
+        height: 220px;
+    }
+}
+```
+
+### استفاده از تصاویر متفاوت برای دستگاه‌ها
+
+در برخی پروژه‌ها می‌توان برای نمایشگرهای مختلف تصاویر متفاوتی تعریف کرد.
+
+```html
+<picture>
+    <source
+        media="(max-width: 576px)"
+        srcset="mobile.jpg">
+
+    <source
+        media="(max-width: 992px)"
+        srcset="tablet.jpg">
+
+    <img src="desktop.jpg" alt="تصویر بنر">
+</picture>
+```
+
+در این مثال مرورگر با توجه به شرایط Media، منبع تصویر مناسب را انتخاب می‌کند.
+
+## 16. ترکیب Media Queries با Flexbox و Grid
+
+Media Queries به‌تنهایی مسئول طراحی واکنش‌گرا نیستند.
+
+ترکیب آن‌ها با Flexbox و CSS Grid باعث می‌شود بتوانیم چیدمان‌های منعطف‌تری ایجاد کنیم.
+
+### ترکیب Media Query با Flexbox
+
+```css
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    flex: 1 1 30%;
+}
+
+@media (max-width: 768px) {
+    .card {
+        flex-basis: 45%;
+    }
+}
+
+@media (max-width: 576px) {
+    .card {
+        flex-basis: 100%;
+    }
+}
+```
+
+### ترکیب Media Query با CSS Grid
+
+```css
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+@media (max-width: 992px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
+```
+
+### استفاده از Grid بدون Media Query
+
+گاهی می‌توان با قابلیت‌های خود CSS Grid به طراحی واکنش‌گرا رسید.
+
+```css
+.container {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+```
+
+در این روش تعداد ستون‌ها با توجه به فضای موجود به‌صورت خودکار تنظیم می‌شود.
+
+## 17. نکات مهم و بهترین روش‌ها
+
+برای طراحی صفحات واکنش‌گرا رعایت نکات زیر اهمیت زیادی دارد.
+
+### 17.1. استفاده از Viewport Meta Tag
+
+در بخش Head فایل HTML حتماً کد زیر را قرار دهید:
+
+```html
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+```
+
+این تگ به مرورگرهای موبایل کمک می‌کند عرض Layout را متناسب با عرض دستگاه تنظیم کنند.
+
+بدون این تگ ممکن است Media Queryها در موبایل مطابق انتظار عمل نکنند.
+
+### 17.2. استفاده از واحدهای نسبی
+
+به‌جای استفاده بیش‌ازحد از واحدهای ثابت مانند px از واحدهای زیر نیز استفاده کنید:
+
+| واحد | کاربرد |
+|---|---|
+| % | اندازه نسبت به عنصر والد |
+| rem | اندازه نسبت به فونت ریشه |
+| em | اندازه نسبت به فونت عنصر والد |
+| vw | درصدی از عرض Viewport |
+| vh | درصدی از ارتفاع Viewport |
+
+مثال:
+
+```css
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+h1 {
+    font-size: 2rem;
+}
+```
+
+### 17.3. جلوگیری از اسکرول افقی
+
+یکی از مشکلات رایج طراحی موبایل، ایجاد اسکرول افقی ناخواسته است.
+
+برای جلوگیری از این مشکل:
+
+```css
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 15px;
+}
+```
+
+توجه داشته باشید که `overflow-x: hidden` نباید راه‌حل پیش‌فرض برای پنهان کردن مشکلات عرض عناصر باشد؛ بهتر است علت اصلی بیرون‌زدگی پیدا و اصلاح شود.
+
+### 17.4. استفاده از max-width
+
+برای جلوگیری از کشیده شدن بیش‌ازحد محتوا در صفحه‌های بزرگ:
+
+```css
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+```
+
+### 17.5. توجه به اندازه دکمه‌ها
+
+در موبایل کاربران با انگشت روی دکمه‌ها کلیک می‌کنند.
+
+بنابراین دکمه‌ها باید فضای لمسی مناسبی داشته باشند.
+
+```css
+button {
+    min-height: 44px;
+    padding: 10px 20px;
+}
+```
+
+### 17.6. استفاده از طراحی Mobile First
+
+در بسیاری از پروژه‌های جدید بهتر است ابتدا نسخه موبایل را طراحی کنیم و سپس طراحی را برای نمایشگرهای بزرگ توسعه دهیم.
+
+### 17.7. توجه به دسترس‌پذیری
+
+در طراحی واکنش‌گرا فقط اندازه صفحه مهم نیست.
+
+موارد زیر نیز اهمیت دارند:
+
+- خوانایی متن.
+- کنتراست مناسب رنگ‌ها.
+- امکان استفاده با صفحه‌کلید.
+- اندازه مناسب عناصر قابل کلیک.
+- پشتیبانی از کاهش حرکت انیمیشن‌ها.
+
+## 18. اشتباهات رایج
+
+### اشتباه اول: فراموش کردن Viewport
+
+اشتباه:
+
+```html
+<head>
+    <title>My Website</title>
+</head>
+```
+
+روش صحیح:
+
+```html
+<head>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Website</title>
+</head>
+```
+
+### اشتباه دوم: استفاده بیش‌ازحد از اندازه‌های ثابت
+
+اشتباه:
+
+```css
+.container {
+    width: 1200px;
+}
+```
+
+روش بهتر:
+
+```css
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+```
+
+### اشتباه سوم: تعریف نکردن Media Query مناسب
+
+اگر عرض صفحه برای چیدمان سه‌ستونه کافی نباشد، عناصر ممکن است روی یکدیگر قرار بگیرند یا از صفحه خارج شوند.
+
+راه‌حل: در نقطه‌ای که چیدمان به فضای بیشتری نیاز دارد، تعداد ستون‌ها را کاهش دهید.
+
+### اشتباه چهارم: استفاده نادرست از Breakpoints
+
+نباید تصور کنیم همه موبایل‌ها، تبلت‌ها و لپ‌تاپ‌ها عرض یکسانی دارند.
+
+بهتر است Breakpointها با توجه به نیاز واقعی محتوا انتخاب شوند.
+
+### اشتباه پنجم: تست نکردن در اندازه‌های مختلف
+
+طراحی فقط در یک اندازه صفحه ممکن است مشکلات زیادی داشته باشد.
+
+صفحه باید در عرض‌های مختلف بررسی شود.
+
+## 19. تست طراحی واکنش‌گرا
+
+برای بررسی عملکرد Media Queries می‌توان از ابزارهای مختلفی استفاده کرد.
+
+### 19.1. Chrome DevTools
+
+مرورگر Google Chrome ابزار مناسبی برای تست طراحی واکنش‌گرا دارد.
+
+مراحل:
+
+1. صفحه وب را در Chrome باز کنید.
+2. کلید F12 را فشار دهید.
+3. ابزار Device Toolbar را فعال کنید.
+4. اندازه صفحه را تغییر دهید.
+5. نمایش وب‌سایت را در دستگاه‌های مختلف بررسی کنید.
+
+میانبر فعال‌سازی Device Toolbar:
+
+```text
+Ctrl + Shift + M
+```
+
+### 19.2. بررسی اندازه‌های مختلف
+
+پیشنهاد می‌شود صفحه را در اندازه‌های زیر آزمایش کنید:
+
+| عرض صفحه | نوع نمایش |
+|---:|---|
+| 320px | موبایل کوچک |
+| 375px | موبایل |
+| 430px | موبایل بزرگ |
+| 768px | تبلت |
+| 1024px | تبلت بزرگ |
+| 1280px | لپ‌تاپ |
+| 1440px | دسکتاپ |
+
+این اندازه‌ها صرفاً نمونه‌هایی برای آزمایش هستند و محدود به دستگاه خاصی نیستند.
+
+### 19.3. مواردی که باید بررسی شوند
+
+- آیا منو در موبایل درست نمایش داده می‌شود؟
+- آیا متن‌ها از صفحه خارج نمی‌شوند؟
+- آیا تصاویر متناسب با عرض صفحه هستند؟
+- آیا کارت‌ها به‌درستی تغییر چیدمان می‌دهند؟
+- آیا دکمه‌ها به‌راحتی قابل لمس هستند؟
+- آیا اسکرول افقی ناخواسته وجود دارد؟
+- آیا Sidebar در موبایل به محل مناسبی منتقل می‌شود؟
+- آیا صفحه در حالت افقی و عمودی مناسب است؟
+
+## 20. جمع‌بندی
+
+Media Queries یکی از مهم‌ترین ابزارهای CSS برای پیاده‌سازی طراحی واکنش‌گرا است.
+
+با استفاده از این قابلیت می‌توانیم استایل صفحات را بر اساس ویژگی‌های مختلف نمایشگر تغییر دهیم.
+
+مهم‌ترین مواردی که در این آموزش یاد گرفتیم:
+
+1. مفهوم Responsive Web Design.
+2. ساختار و نحوه نوشتن Media Queries.
+3. تفاوت min-width و max-width.
+4. مفهوم Breakpoints.
+5. طراحی صفحات برای موبایل، تبلت و دسکتاپ.
+6. تفاوت روش Mobile First و Desktop First.
+7. بررسی جهت نمایش دستگاه با orientation.
+8. بررسی قابلیت Hover.
+9. ترکیب Media Queries با Flexbox و Grid.
+10. نکات مهم برای بهبود تجربه کاربری.
+
+### الگوی پیشنهادی برای شروع یک پروژه Responsive
+
+```css
+/* Base Styles - Mobile First */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Tahoma, sans-serif;
+}
+
+.container {
+    width: 100%;
+    padding: 15px;
+    margin: auto;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+/* Tablet */
+
+@media (min-width: 768px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* Desktop */
+
+@media (min-width: 992px) {
+
+    .container {
+        max-width: 1200px;
+    }
+
+    .grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+
+}
+
+/* Large Desktop */
+
+@media (min-width: 1200px) {
+
+    .container {
+        max-width: 1320px;
+    }
+
+}
+```
+
+**نتیجه نهایی:** با ترکیب اصول طراحی واکنش‌گرا، Media Queries، Flexbox، CSS Grid و واحدهای نسبی می‌توان وب‌سایت‌هایی ساخت که در موبایل، تبلت و دسکتاپ تجربه کاربری مناسبی ارائه دهند.
+
+---
+
+**منابع پیشنهادی برای مطالعه بیشتر:**
+
+- MDN - CSS Media Queries: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries
+- MDN - Responsive Design: https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design
+- MDN - CSS Grid Layout: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout
+- MDN - CSS Flexible Box Layout: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout
+- W3Schools - CSS Media Queries: https://www.w3schools.com/css/css_rwd_mediaqueries.asp

@@ -1058,11 +1058,11 @@ button {
 - اندازه مناسب عناصر قابل کلیک.
 - پشتیبانی از کاهش حرکت انیمیشن‌ها.
 
-## 19. تست طراحی واکنش‌گرا
+## تست طراحی واکنش‌گرا
 
 برای بررسی عملکرد Media Queries می‌توان از ابزارهای مختلفی استفاده کرد.
 
-### 19.1. Chrome DevTools
+### Chrome DevTools
 
 مرورگر Google Chrome ابزار مناسبی برای تست طراحی واکنش‌گرا دارد.
 
@@ -1080,7 +1080,7 @@ button {
 Ctrl + Shift + M
 ```
 
-### 19.2. بررسی اندازه‌های مختلف
+### بررسی اندازه‌های مختلف
 
 پیشنهاد می‌شود صفحه را در اندازه‌های زیر آزمایش کنید:
 
@@ -1096,7 +1096,7 @@ Ctrl + Shift + M
 
 این اندازه‌ها صرفاً نمونه‌هایی برای آزمایش هستند و محدود به دستگاه خاصی نیستند.
 
-### 19.3. مواردی که باید بررسی شوند
+### مواردی که باید بررسی شوند
 
 - آیا منو در موبایل درست نمایش داده می‌شود؟
 - آیا متن‌ها از صفحه خارج نمی‌شوند؟
@@ -1106,8 +1106,6 @@ Ctrl + Shift + M
 - آیا اسکرول افقی ناخواسته وجود دارد؟
 - آیا Sidebar در موبایل به محل مناسبی منتقل می‌شود؟
 - آیا صفحه در حالت افقی و عمودی مناسب است؟
-
-## 20. جمع‌بندی
 
 Media Queries یکی از مهم‌ترین ابزارهای CSS برای پیاده‌سازی طراحی واکنش‌گرا است.
 
@@ -1193,13 +1191,3 @@ body {
 ```
 
 **نتیجه نهایی:** با ترکیب اصول طراحی واکنش‌گرا، Media Queries، Flexbox، CSS Grid و واحدهای نسبی می‌توان وب‌سایت‌هایی ساخت که در موبایل، تبلت و دسکتاپ تجربه کاربری مناسبی ارائه دهند.
-
----
-
-**منابع پیشنهادی برای مطالعه بیشتر:**
-
-- MDN - CSS Media Queries: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries
-- MDN - Responsive Design: https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design
-- MDN - CSS Grid Layout: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout
-- MDN - CSS Flexible Box Layout: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout
-- W3Schools - CSS Media Queries: https://www.w3schools.com/css/css_rwd_mediaqueries.asp

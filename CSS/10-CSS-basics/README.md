@@ -528,7 +528,7 @@ box-shadow: 5px 5px 15px gray;
 نکته:
 مقدار `blur-radius` نمی‌تواند منفی باشد.
 
-## 3.5. spread-radius
+## spread-radius
 
 میزان گسترش سایه را مشخص می‌کند.
 

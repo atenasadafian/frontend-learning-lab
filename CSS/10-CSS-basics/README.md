@@ -663,7 +663,7 @@ box-shadow: 0 0 10px 5px gray;
 
 ---
 
-# 4. ویژگی text-shadow
+# ویژگی text-shadow
 
 ویژگی `text-shadow` برای ایجاد سایه در متن‌ها استفاده می‌شود.
 

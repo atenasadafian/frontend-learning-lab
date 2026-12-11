@@ -605,7 +605,7 @@ box-shadow: 0 0 10px 5px gray;
 
 ---
 
-## 3.8. inset در box-shadow
+## inset در box-shadow
 
 کلمه کلیدی `inset` باعث می‌شود سایه به‌جای بیرون عنصر، در داخل آن ایجاد شود.
 

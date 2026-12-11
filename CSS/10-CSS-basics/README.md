@@ -511,7 +511,7 @@ box-shadow: 0 10px gray;
 }
 ```
 
-## 3.4. blur-radius
+## blur-radius
 
 میزان محو بودن سایه را مشخص می‌کند.
 

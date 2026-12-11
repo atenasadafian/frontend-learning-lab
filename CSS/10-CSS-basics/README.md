@@ -491,7 +491,7 @@ box-shadow: 10px 0 gray;
 }
 ```
 
-## 3.3. offset-y
+## offset-y
 
 موقعیت عمودی سایه را مشخص می‌کند.
 

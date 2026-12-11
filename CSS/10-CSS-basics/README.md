@@ -548,7 +548,7 @@ box-shadow: 0 0 10px 5px gray;
 }
 ```
 
-## 3.6. color
+## color
 
 رنگ سایه را مشخص می‌کند.
 

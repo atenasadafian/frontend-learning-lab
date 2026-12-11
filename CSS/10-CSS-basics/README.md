@@ -439,7 +439,7 @@ img:hover {
 - تصاویر
 - فرم‌ها و ورودی‌ها
 
-## 3.1. ساختار box-shadow
+## ساختار box-shadow
 
 ```css
 selector {

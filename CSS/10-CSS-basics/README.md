@@ -827,7 +827,7 @@ h1 {
 
 ---
 
-# 6. تفاوت box-shadow و filter: drop-shadow()
+# تفاوت box-shadow و filter: drop-shadow()
 
 این دو ویژگی ممکن است در ظاهر شبیه یکدیگر باشند، اما عملکرد متفاوتی دارند.
 

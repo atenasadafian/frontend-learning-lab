@@ -1,11 +1,6 @@
 # CSS Transitions (ترنزیشن‌ها)؛ ایجاد تغییرات نرم در CSS
 
-## فهرست مطالب
-
-- [1. مقدمه](#1-مقدمه)
-- [2. Transition چیست؟](#2-transition-چیست)
-- [3. چرا از Transition استفاده می‌کنیم؟](#3-چرا-از-transition-استفاده-میکنیم)
-- [4. ویژگی‌های اصلی Transition](#4-ویژگیهای-اصلی-transition)
+](#4-ویژگیهای-اصلی-transition)
   - [4.1. transition-property](#41-transition-property)
   - [4.2. transition-duration](#42-transition-duration)
   - [4.3. transition-timing-function](#43-transition-timing-function)

@@ -1,9 +1,5 @@
 # CSS Transitions (ترنزیشن‌ها)؛ ایجاد تغییرات نرم در CSS
 
-](#4-ویژگیهای-اصلی-transition)
-  - [4.1. transition-property](#41-transition-property)
-  - [4.2. transition-duration](#42-transition-duration)
-  - [4.3. transition-timing-function](#43-transition-timing-function)
   - [4.4. transition-delay](#44-transition-delay)
 - [5. خاصیت کوتاه‌نویسی transition](#5-خاصیت-کوتاهنویسی-transition)
 - [6. انواع Timing Function](#6-انواع-timing-function)

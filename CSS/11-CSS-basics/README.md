@@ -460,7 +460,7 @@ transition: property duration timing-function delay;
 
 ---
 
-## 8. ویژگی‌های قابل استفاده با Transition
+## ویژگی‌های قابل استفاده با Transition
 
 تمام ویژگی‌های CSS قابلیت Transition ندارند.
 

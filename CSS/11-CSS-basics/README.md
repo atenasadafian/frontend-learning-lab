@@ -353,7 +353,7 @@ transition: property duration timing-function delay;
 
 ---
 
-## 6. انواع Timing Function
+## انواع Timing Function
 
 برای درک بهتر Timing Function، می‌توانیم عملکرد آن‌ها را با یکدیگر مقایسه کنیم.
 

@@ -79,7 +79,7 @@ Transition یکی از قابلیت‌های CSS است که امکان ایجا
 | `transition-timing-function` | تعیین الگوی سرعت تغییر |
 | `transition-delay` | تعیین زمان تأخیر قبل از شروع تغییر |
 
-### 4.1. transition-property
+### transition-property
 
 این ویژگی مشخص می‌کند کدام ویژگی CSS باید تحت تأثیر Transition قرار بگیرد.
 

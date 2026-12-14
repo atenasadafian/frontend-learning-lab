@@ -421,7 +421,7 @@ transition: property duration timing-function delay;
 
 ---
 
-## 7. استفاده از چند Transition
+## استفاده از چند Transition
 
 گاهی لازم است چند ویژگی مختلف یک عنصر به‌صورت هم‌زمان یا با زمان‌بندی متفاوت تغییر کنند.
 

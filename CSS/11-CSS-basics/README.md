@@ -174,7 +174,7 @@ Transition یکی از قابلیت‌های CSS است که امکان ایجا
 
 **نکته:** اگر مقدار `transition-duration` را مشخص نکنیم، مقدار پیش‌فرض آن `0s` است؛ بنابراین Transition قابل مشاهده‌ای نخواهیم داشت.
 
-### 4.3. transition-timing-function
+### transition-timing-function
 
 این ویژگی نحوه تغییر سرعت Transition را مشخص می‌کند.
 

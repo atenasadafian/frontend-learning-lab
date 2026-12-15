@@ -637,7 +637,7 @@ transition: property duration timing-function delay;
 
 ---
 
-## 10. تفاوت Transition و Animation
+## تفاوت Transition و Animation
 
 هر دو قابلیت برای ایجاد حرکت و تغییرات بصری در CSS استفاده می‌شوند، اما تفاوت‌های مهمی دارند.
 

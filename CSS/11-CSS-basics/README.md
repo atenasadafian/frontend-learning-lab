@@ -669,7 +669,7 @@ transition: property duration timing-function delay;
 
 ---
 
-## 11. نکات مهم و بهترین روش‌ها
+## نکات مهم و بهترین روش‌ها
 
 ### 1. Transition را روی وضعیت اولیه تعریف کنید
 

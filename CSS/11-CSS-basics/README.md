@@ -498,7 +498,7 @@ transition: property duration timing-function delay;
 
 ---
 
-## 9. مثال‌های کاربردی
+## مثال‌های کاربردی
 
 ### مثال اول: تغییر رنگ دکمه هنگام Hover
 

@@ -260,7 +260,7 @@ transition-timing-function: cubic-bezier(x1, y1, x2, y2);
 
 در این مثال تغییر عرض به چهار مرحله تقسیم می‌شود.
 
-### 4.4. transition-delay
+### transition-delay
 
 این ویژگی مشخص می‌کند Transition با چه تأخیری شروع شود.
 

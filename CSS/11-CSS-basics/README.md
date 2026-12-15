@@ -298,7 +298,7 @@ transition-timing-function: cubic-bezier(x1, y1, x2, y2);
 
 ---
 
-## 5. خاصیت کوتاه‌نویسی transition
+## خاصیت کوتاه‌نویسی transition
 
 برای نوشتن تمام ویژگی‌های Transition نیازی نیست هر چهار ویژگی را جداگانه تعریف کنیم.
 

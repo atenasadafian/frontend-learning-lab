@@ -198,7 +198,7 @@
 - `3`: سه بار اجرا
 - `infinite`: اجرای نامحدود
 
-### 6. animation-direction
+### animation-direction
 
 جهت اجرای انیمیشن را مشخص می‌کند.
 

@@ -141,7 +141,7 @@
 - `2s`: دو ثانیه
 - `500ms`: نیم ثانیه
 
-### 3. animation-timing-function
+### animation-timing-function
 
 سرعت تغییرات انیمیشن را در طول زمان کنترل می‌کند.
 

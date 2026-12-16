@@ -182,7 +182,7 @@
 
 در این مثال انیمیشن پس از یک ثانیه شروع می‌شود.
 
-### 5. animation-iteration-count
+### animation-iteration-count
 
 تعداد دفعات اجرای انیمیشن را مشخص می‌کند.
 

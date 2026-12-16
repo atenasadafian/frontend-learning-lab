@@ -125,7 +125,7 @@
 }
 ```
 
-### 2. animation-duration
+### animation-duration
 
 مدت زمان اجرای یک چرخه انیمیشن را مشخص می‌کند.
 

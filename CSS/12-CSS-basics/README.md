@@ -236,7 +236,7 @@
 | `backwards` | اعمال وضعیت ابتدایی انیمیشن در زمان تأخیر |
 | `both` | ترکیب forwards و backwards |
 
-### 8. animation-play-state
+### animation-play-state
 
 برای متوقف کردن یا ادامه دادن انیمیشن استفاده می‌شود.
 

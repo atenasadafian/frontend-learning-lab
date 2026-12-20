@@ -546,7 +546,7 @@ console.log(Math.random());
 
 ---
 
-### 3. Boolean (بولی)
+### Boolean (بولی)
 
 نوع داده `Boolean` فقط دو مقدار دارد:
 

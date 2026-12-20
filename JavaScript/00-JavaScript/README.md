@@ -342,7 +342,7 @@ let userEmailAddress = "ali@example.com";
 
 ---
 
-### 1. String (رشته)
+### String (رشته)
 
 نوع داده `String` برای ذخیره و نگهداری متن استفاده می‌شود.
 

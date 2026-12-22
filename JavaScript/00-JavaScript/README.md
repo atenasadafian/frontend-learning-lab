@@ -759,7 +759,7 @@ console.log(numbers);
 // [1, 2]
 ```
 
-**3. unshift()**
+**unshift()**
 
 افزودن عنصر به ابتدای آرایه:
 

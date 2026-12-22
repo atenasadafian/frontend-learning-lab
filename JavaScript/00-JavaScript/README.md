@@ -733,7 +733,7 @@ console.log(numbers.length); // 4
 
 #### متدهای پرکاربرد Array
 
-**1. push()**
+**push()**
 
 افزودن عنصر به انتهای آرایه:
 

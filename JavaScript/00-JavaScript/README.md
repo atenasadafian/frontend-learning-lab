@@ -796,7 +796,7 @@ console.log(fruits.includes("Banana")); // true
 console.log(fruits.includes("Mango"));  // false
 ```
 
-**6. indexOf()**
+**indexOf()**
 
 پیدا کردن شماره اندیس یک عنصر:
 

@@ -785,7 +785,7 @@ console.log(numbers);
 // [2, 3]
 ```
 
-**5. includes()**
+**includes()**
 
 بررسی وجود یک مقدار در آرایه:
 

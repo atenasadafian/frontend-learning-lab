@@ -806,7 +806,7 @@ let fruits = ["Apple", "Banana", "Orange"];
 console.log(fruits.indexOf("Banana")); // 1
 ```
 
-**7. slice()**
+**slice()**
 
 دریافت بخشی از آرایه بدون تغییر آرایه اصلی:
 

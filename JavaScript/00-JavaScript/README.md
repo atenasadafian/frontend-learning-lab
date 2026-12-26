@@ -895,7 +895,7 @@ console.log(mixedArray);
 
 ---
 
-### 5. Object (شیء)
+### Object (شیء)
 
 Object یکی از مهم‌ترین ساختارهای داده در JavaScript است.
 
